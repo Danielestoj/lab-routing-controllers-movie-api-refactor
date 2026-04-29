@@ -1,7 +1,7 @@
 // src/controllers/peliculasController.js
 const db = require('../data/peliculas')
 
-// GET /api/peliculas
+// GET /api/peliculas/
 const listarPeliculas = (req, res) => {
   const { genero, pagina = 1, limite = 10 } = req.query
 
